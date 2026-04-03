@@ -28,7 +28,7 @@ from rich.markdown import Markdown
 # ╚══════════════════════════════════════════════════════════════════╝
 
 OLLAMA_URL = "http://localhost:11434"
-MODELO = "llama3"
+MODELO = "llama3.2"
 TIMEOUT = 120  # segundos — modelos locais podem demorar em hardware modesto
 
 console = Console(width=100)

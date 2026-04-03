@@ -34,7 +34,7 @@ from rich.markdown import Markdown
 # ╚══════════════════════════════════════════════════════════════════╝
 
 OLLAMA_URL = "http://localhost:11434"
-MODELO = "llama3"
+MODELO = "llama3.2"
 
 console = Console(width=100)
 
