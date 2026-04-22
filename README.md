@@ -1,3 +1,13 @@
+> ## ⚠️ Este repositório foi migrado
+>
+> Todo o código deste projeto foi consolidado no monorepo **[nursia-research-lab](https://github.com/rogeriorrodrigues/nursia-research-lab)**, onde convive com outras demos do projeto NursIA.
+>
+> A demo específica deste repositório agora está em [`demos/02-clinical-ai-tutor`](https://github.com/rogeriorrodrigues/nursia-research-lab/tree/main/demos/02-clinical-ai-tutor).
+>
+> Este repositório está arquivado e não recebe mais atualizações.
+>
+> ---
+
 <p align="center">
   <strong>
     <h1 align="center">Clinical AI Tutor Demo</h1>
